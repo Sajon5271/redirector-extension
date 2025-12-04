@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="#FF0000"/>
+
+  <!-- YouTube play button shape (white) -->
+  <path d="M 45 35 L 45 93 L 90 64 Z" fill="#FFFFFF"/>
+
+  <!-- Arrow indicating redirection -->
+  <path d="M 75 25 L 95 25 L 95 15 L 110 27 L 95 39 L 95 29 L 75 29 Z"
+        fill="#FFFFFF" stroke="#FF0000" stroke-width="1"/>
+</svg>
